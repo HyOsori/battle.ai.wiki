@@ -9,7 +9,7 @@
  최초 게임판을 생성. 턴 순서가 정해진 pid배열을 parameter로 받는다. 초기에 배열 순서대로 게임을 진행.
 
 
-* bool onAction(pid, JSON)
+* bool onAction(pid, dict())
 
  request가 적합한 메세지 타입을 받았을 경우 GameServer에서 호출한다.
  플레이어의 액션이 유효한지(valid), 유효하지 않은지(invalid) 판별 후 결과에 따라 boolean값을 리턴한다.
