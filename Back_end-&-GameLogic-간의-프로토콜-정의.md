@@ -6,7 +6,7 @@
  `{"msg" : "user_info", "msg_type" : "init", "user_data" : {"username" : user_id}}`
 
 * [Server -> Client Ready Check]
-
+ `{"msg" : "game_handler", "msg_type" : "ready", "data" : {}}`
 
 * [Server -> Client Request]
 
