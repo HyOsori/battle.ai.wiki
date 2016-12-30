@@ -2,11 +2,11 @@
 
  It is description page of **'How to write wiki for battle.ai'**. this page includes template for this wiki page and simple tips for write wiki.
 
-1) Wiki template for Battle.ai
+* [Wiki template for Battle.ai](# Wiki template for Battle.ai)
 
-2) Simple tips for writing wiki
+* [Simple tips for writing wiki](# Simple tips for writing wiki)
 
-### Wiki template for Battle.ai
+## Wiki template for Battle.ai
 
 start from here!!
 
@@ -102,10 +102,10 @@ for i in l:
 
 
 
+end of template
 
 
-
-### Simple tips for writing wiki
+## Simple tips for writing wiki
 
  I think you know about the basic markdown syntax and I'll tell you what you need to write markdown.
 
