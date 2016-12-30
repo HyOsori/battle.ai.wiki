@@ -11,7 +11,7 @@
 start from here!!
 
 # Big Title or Page Name
-# (in wiki: skip it, in README.md: must write it)
+(in wiki: skip it, in README.md: must write it)
 
 * [chapter 1](#chapter1)
 * [chapter 2](#chapter2)
