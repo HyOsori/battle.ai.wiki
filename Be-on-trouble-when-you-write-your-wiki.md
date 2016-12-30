@@ -8,11 +8,96 @@
 
 ### Wiki template for Battle.ai
 
+start from here!!
+
+# Big Title or Page Name
+
+* [chapter 1](#chapter1)
+* [chapter 2](#chapter2)
+* [chapter 3](#chapter3)
+    * inner chapter 1(optional)
+    * inner chapter 2(optional)
+* [chapter 4](#chapter4)
+
+```markdown
+# Big Title or Page Name
+
+* [chapter 1](#chapter1)
+* [chapter 2](#chapter2)
+* [chapter 3](#chapter3)
+    * inner chapter 1(optional)
+    * inner chapter 2(optional)
+* [chapter 4](#chapter4)
+```
+
+## chapter1
+
+### inner chapter 1-1
+
+description about something ...
+
+abcdefghijklmnok aaaaa   ddfdf  sdf asddf  `code related variable` or `filename` must write like this. and if you need to put your code here do this code
+
+```markdown
+## chapter1
+
+### inner chapter 1-1
+
+description about something ...
+
+abcdefghijklmnok aaaaa   ddfdf  sdf asddf  `code related variable` or `filename` must write like this. and if you need to put your code here do this code
+```
+
+```c++
+int main(void) {
+    printf("Hello World!\n");
+}
+```
+> If you have something to tell about code additionally, write them in here
+
+```markdown
+> If you have something to tell about code additionally, write them in here
+```
+
+### inner chapter 1-2
+
+something that you want to write. .......
+
+**filename**
+
+```markdown
+### inner chapter 1-2
+
+something that you want to write. .......
+
+**filename**
+```
+
+```python
+l = [1, 2, 3]
+for i in l:
+    print(i)
+```
+>**IMPORTANT**: if you want to emphasize something, do like this
+
+---
+```markdown
+>**IMPORTANT**: if you want to emphasize something, do like this
+
+---
+```
+
+## chapter2
+
+---
+## chapter3
+
+---
+## chapter4
+
 ---
 
-```
-template code
-```
+
 
 
 
