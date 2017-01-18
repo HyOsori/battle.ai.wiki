@@ -221,6 +221,9 @@ Now we can put a link to our image in edit page:
 > Set height : 
 > /img/imagename.png|height=100px
 
+
+
+
 Save and there's your image for all to see:
 [[/img/showing_img.png|width=500px]]
 
