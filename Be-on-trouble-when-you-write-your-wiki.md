@@ -145,6 +145,7 @@ Checking connectivity... done.
 Next, if you look in the cloned wiki's repository, you'll see your pages as markdown files:
 ```
 $ cd battle.ai.wiki/
+
 $ ls
 Back_end-&-GameLogic-간의-프로토콜-정의.md
 Backend.md
@@ -200,12 +201,11 @@ To https://github.com/HyOsori/battle.ai.wiki.git
 
 
 Now we can put a link to our image in edit page:
-
 [[/img/edit_image.png|width=500px]]
 
 
-Save and there's your image for all to see:
 
+Save and there's your image for all to see:
 [[/img/showing_img.png|width=500px]]
 
 
