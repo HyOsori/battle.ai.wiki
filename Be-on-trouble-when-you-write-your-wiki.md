@@ -128,3 +128,84 @@ end of template
 
 ### Insert image
 
+First, clone the wiki repository on local
+
+[[/img/wiki_clone.png|alt=clone the wiki]]
+
+```
+$ git clone https://github.com/HyOsori/battle.ai.wiki.git
+Cloning into 'battle.ai.wiki'...
+remote: Counting objects: 67, done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 67 (delta 2), reused 0 (delta 0), pack-reused 61
+Unpacking objects: 100% (67/67), done.
+Checking connectivity... done.
+```
+
+Next, if you look in the cloned wiki's repository, you'll see your pages as markdown files:
+```
+$ cd battle.ai.wiki/
+$ ls
+Back_end-&-GameLogic-간의-프로토콜-정의.md
+Backend.md
+Be-on-trouble-when-you-write-your-wiki.md
+Frontend.md
+GameLogic.md
+Home.md
+Overall-Description-about-implementation.md
+Web-page-&-Back-end-사이의-프로토콜-정의.md
+```
+
+Create a new directory called 'img'(it doesn't matter what you call it):
+```
+$mkdir img
+```
+
+Then copy your picture(s) into the 'img' directory
+And commit your changes and push back to GitHub:
+```
+$ git add .
+```
+
+```
+$ git status
+On branch master
+Your branch is up-to-date with 'origin/master'.
+Changes to be committed:
+  (use "git reset HEAD <file>..." to unstage)
+
+	new file:   GameSeqDiagram.png
+
+```
+
+```
+$ git commit -m "Added seq diagram image"
+[master d7eef32] Added seq diagram image
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 img/GameSeqDiagram.png
+```
+
+```
+$ git push
+Counting objects: 4, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 85.41 KiB | 0 bytes/s, done.
+Total 4 (delta 1), reused 0 (delta 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local objects.
+To https://github.com/HyOsori/battle.ai.wiki.git
+   cc82e70..d7eef32  master -> master
+```
+
+
+
+Now we can put a link to our image in edit page:
+
+[[/img/edit_image.png]]
+
+
+Save and there's your image for all to see:
+
+[[/img/showing_img.png]]
+
+
