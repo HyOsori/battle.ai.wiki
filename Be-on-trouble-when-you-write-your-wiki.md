@@ -204,22 +204,22 @@ Now we can put a link to our image in edit page:
 [[/img/edit_image.png|width=500px]]
 > 
 > Just the photo.
-> [[/img/imagename.png]]
+> /img/imagename.png
 > 
 > With alt
-> [[/img/imagename.png|alt=Image Description]]
+> /img/imagename.png|alt=Image Description
 >
 > With frame and caption
-> [[/img/imagename.png|frame|alt=.....]]
+> /img/imagename.png|frame|alt=.....
 >
 > Align left, center or right
-> [[/img/imagename.png|align=left(or centor or right)]]
+> /img/imagename.png|align=left(or centor or right)
 >
 > Set width
-> [[/img/imagename.png|width=100px]]
+> /img/imagename.png|width=100px
 >
 > Set height
-> [[/img/imagename.png|height=100px]]
+> /img/imagename.png|height=100px
 
 Save and there's your image for all to see:
 [[/img/showing_img.png|width=500px]]
