@@ -201,11 +201,11 @@ To https://github.com/HyOsori/battle.ai.wiki.git
 
 Now we can put a link to our image in edit page:
 
-[[/img/edit_image.png|width=300px]]
+[[/img/edit_image.png|width=500px]]
 
 
 Save and there's your image for all to see:
 
-[[/img/showing_img.png|width=300px]]
+[[/img/showing_img.png|width=500px]]
 
 
