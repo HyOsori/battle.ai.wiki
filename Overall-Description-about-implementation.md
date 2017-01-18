@@ -12,7 +12,7 @@
 
 ### inner chapter 1-1
 
-Game running sequence diagram (GameSeqDiagram Img)
+Game running sequence diagram
 
 
 [[/img/GameSeqDiagram.png|alt=Test]]
