@@ -15,4 +15,4 @@
 Game running sequence diagram (GameSeqDiagram Img)
 
 
-[[/img/GameSeqDiagram.png]]
+[[/img/GameSeqDiagram.png|alt=Test]]
