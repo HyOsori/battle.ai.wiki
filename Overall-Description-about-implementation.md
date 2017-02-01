@@ -53,7 +53,7 @@ on_action(player's id, (game_dependent_data))
 
 * `on_end`
 
-`on_end` is called by gamelogic. it is called when the game is over. it passes arguments, is_valid_end and game_result message
+`on_end` is called by gamelogic. it is called when the game is over. it passes arguments, is_valid_end(boolean) and game_result message
 ```
 def on_end(self, is_valid_end, (game_dependent_result)):
     ...
