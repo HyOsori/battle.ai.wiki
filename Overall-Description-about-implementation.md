@@ -37,11 +37,28 @@ flow 7, 8, 11, 12
 
 #### with gamelogic
 
+* `on_ready`
+
+Before game start, call `on_ready` function. this function ask clients "are you ready"
+```python
+on_ready([player1_id, player2_id, player3_id, ... ])
+```
+> callback function
+
+* `request_ready
+
+This function is for dude. when dude call this function. server ask clients that "are you ready?"
+```python
+request_ready({player1_id: (initial_game_data), player2_id: (initial_game_data)})
+```
+
+> dictinary argument is passed. Using this arguments, server send clients ready or not
+
 * `on_start`
 
-At starting game, call `on_start` function. it have argument, player's id list.
+After all players return ready, when execute function `on_start`. this function is start point for game loop.
 ```python
-on_start([player1_id, player2_id, player3_id, ... ])
+on_start()
 ```
 
 * `on_action`
@@ -53,9 +70,7 @@ on_action(player's id, (game_dependent_data))
 
 * `on_end`
 
-`on_end` is called by gamelogic. it is called when the game is over. it passes arguments, is_valid_end(boolean) and game_result message
+`on_end` is called by dude. it is called when the game is over. it passes arguments, is_valid_end(boolean) and game_result message
 ```
-def on_end(self, is_valid_end, (game_dependent_result)):
-    ...
-    pass
+on_end(self, is_valid_end, (game_dependent_result)):
 ```
