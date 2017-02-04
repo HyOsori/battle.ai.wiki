@@ -70,10 +70,19 @@ on_action(player's id, (game_dependent_data))
 
 * `on_end`
 
-`on_end` is called by dude. it is called when the game is over. it passes arguments, is_valid_end(boolean) and game_result message
+`on_end` is called by dude. it is called when the game is over.
 ```
-on_end(self, is_valid_end, (game_dependent_result)):
+on_end(self, error_code, (game_dependent_result)):
 ```
+> **IMPORTANT**
+
+> error_code (0: normal end, 100~: socket error, 200~: wrong message error, 300~: AI logic error, 400~: etc error)
+
+> AI logic error: { (customized by game_builder, it started from 100 ~ 199 ) }
+
+> socket error: { 200: "connection_lost", 201: "time_out" }
+
+> wrong message: { 300: "not_json_data", 301: "message_type_error" }
 
 #### with observer
 
