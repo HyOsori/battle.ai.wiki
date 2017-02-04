@@ -19,21 +19,21 @@ Game running sequence diagram
 
 #### with player
 
-flow 1, 3
-```
-{ "msg": "game_handler", "msg_type": "ready", "data": {} }
-```
-
 flow 2, 4
 ```
-{ "msg": "game_handler", "msg_type": "ready", "data": { "response": "OK" } }
+{ "msg": "game_handler", "msg_type": "ready", "data": (game_dependent_data) }
 ```
 
-flow 7, 8, 11, 12
+flow 3, 5
+```
+{ "msg": "game_handler", "msg_type": "ready", "data": { "response": (response) } }
+```
+> response: "OK" or "NO"
+
+flow 8, 9, 12, 13
 ```
 { "msg": "game_data", "msg_type": (game_dependent_msg_type), "data": (game_dependent_data) }
 ```
-
 
 #### with gamelogic
 
@@ -45,7 +45,7 @@ on_ready([player1_id, player2_id, player3_id, ... ])
 ```
 > callback function
 
-* `request_ready
+* `request_ready`
 
 This function is for dude. when dude call this function. server ask clients that "are you ready?"
 ```python
@@ -74,3 +74,23 @@ on_action(player's id, (game_dependent_data))
 ```
 on_end(self, is_valid_end, (game_dependent_result)):
 ```
+
+#### with observer
+
+( ready -> on_game -> end )
+
+* ready(between flow 5 and 6) and end(after flow 14)
+```python
+# ready
+{ "msg": "game_handler", "msg_type": "ready", "data": (game_dependent_data) }
+
+# end
+{ "msg": "game_handler", "msg_type": "end", "data" (game_dependent_result) }
+```
+
+* on game
+```python
+{ "msg": "game_data", "msg_type": (game_dependent_type), "data": (game_dependent_data) }
+```
+
+
