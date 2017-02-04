@@ -84,6 +84,8 @@ on_end(self, error_code, (game_dependent_result)):
 
 > *wrong message*: { 300: "not_json_data", 301: "message_type_error" }
 
+> *unexpected error*: 400
+
 #### with observer
 
 ( ready -> on_game -> end )
