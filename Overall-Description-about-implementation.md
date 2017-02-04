@@ -15,7 +15,7 @@
 Game running sequence diagram
 
 
-[[/img/GameSeqDiagram.png|alt=Test]]
+[[/img/game_seq_diagram.jpg|alt=Test]]
 
 #### with player
 
