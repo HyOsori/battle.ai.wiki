@@ -45,11 +45,11 @@ on_ready([player1_id, player2_id, player3_id, ... ])
 ```
 > callback function
 
-* `request_ready`
+* `on_init_game`
 
 This function is for dude. when dude call this function. server ask clients that "are you ready?"
 ```python
-request_ready({player1_id: (initial_game_data), player2_id: (initial_game_data)})
+on_init_game({player1_id: (initial_game_data), player2_id: (initial_game_data)})
 ```
 
 > dictinary argument is passed. Using this arguments, server send clients ready or not
