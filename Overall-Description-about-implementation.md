@@ -52,7 +52,7 @@ This function is for dude. when dude call this function. server ask clients that
 on_init_game({player1_id: (initial_game_data), player2_id: (initial_game_data)})
 ```
 
-> dictinary argument is passed. Using this arguments, server send clients ready or not
+> dictionary argument is passed. Using this arguments, server send clients ready or not
 
 * `on_start`
 
@@ -63,7 +63,7 @@ on_start()
 
 * `on_action`
 
-When any player do action in its turn, call `on_action` function. it have arguments, current played one and game dependent data
+When any player do action in its turn, call `on_action` function. it has arguments, current played one and game dependent data
 ```
 on_action(player's id, (game_dependent_data))
 ```
