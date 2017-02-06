@@ -52,7 +52,7 @@ This function is for dude. when dude call this function. server ask clients that
 on_init_game({player1_id: (initial_game_data), player2_id: (initial_game_data)})
 ```
 
-> dictinary argument is passed. Using this arguments, server send clients ready or not
+> dictionary argument is passed. Using this arguments, server send clients ready or not
 
 * `on_start`
 
@@ -63,17 +63,28 @@ on_start()
 
 * `on_action`
 
-When any player do action in its turn, call `on_action` function. it have arguments, current played one and game dependent data
+When any player do action in its turn, call `on_action` function. it has arguments, current played one and game dependent data
 ```
 on_action(player's id, (game_dependent_data))
 ```
 
 * `on_end`
 
-`on_end` is called by dude. it is called when the game is over. it passes arguments, is_valid_end(boolean) and game_result message
+`on_end` is called by dude. it is called when the game is over.
 ```
-on_end(self, is_valid_end, (game_dependent_result)):
+on_end(self, error_code, (game_dependent_result)):
 ```
+> **IMPORTANT**: error code classification
+
+> *normal_end*: 0
+
+> *ai logic error*: { (customized by game_builder, it started from 100 ~ 199 ) }
+
+> *socket error*: { 200: "connection_lost", 201: "time_out" }
+
+> *wrong message*: { 300: "not_json_data", 301: "message_type_error" }
+
+> *unexpected error*: 400
 
 #### with observer
 
