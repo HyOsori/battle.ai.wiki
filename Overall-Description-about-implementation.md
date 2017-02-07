@@ -86,6 +86,13 @@ on_end(self, error_code, (game_dependent_result)):
 
 > *unexpected error*: 400
 
+* `request`
+
+`request` is call dude.
+```
+request(player_id, (game_dependent_msg_type), (game_dependent_data))
+```
+
 #### with observer
 
 ( ready -> on_game -> end )
