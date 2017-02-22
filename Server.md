@@ -13,4 +13,67 @@
 
 ## What Design Principles Underlie Server?
 
+overall description
+
+Player 간 AI 대전은 TCP connection 을 통해 이루어진다. 이 게임 내용에 대해서는 websocket 을 통해 client 에 전송 되며 webpage 에서 볼 수 있다.
+
+* playerhandler
+* gamehandler
+* observerhandler
+* webpagehandler
+
+1. playerhandler
+
+ player 의 TCP connection 연결 및 name 설정을 해주는 부분이다.
+
+`handle_stream`
+
+`__accept_handler`
+
+`_on_close`
+
+2. gamehandler
+
+`run`
+
+`_play_handler`
+
+`request_ready`
+
+`on_init_game`
+
+`find_player_by_pid`
+
+`request`
+
+`notify`
+
+`on_end`
+
+`handle_game_end`
+
+`destroy_room`
+
+`delay_action`
+
+3. observerhandler
+
+`initialize`
+
+`open`
+
+`on_message`
+
+`on_close`
+
+`check_origin`
+
+`_response_user_list`
+
+`_response_match`
+
+
+
+
+
  
