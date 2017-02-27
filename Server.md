@@ -28,11 +28,20 @@ Player 간 AI 대전은 TCP connection 을 통해 이루어진다. 이 게임 �
 
 `handle_stream`
 
+player가 서버에 접속하면 실행되는 부분. 콜백에 의해 __accept_handler 호출하며, player의 스트림 정보를 넘겨준다.
+
 `__accept_handler`
+
+player의 스트림 정보를 받아 Player객체를 생성한 후, 해당 player를 player 리스트에 추가한다. attendee에게 추가된 player 정보를 뿌려준다. 실패할 경우, 실패 메세지를 전송한다. 
+
 
 `_on_close`
 
+player의 스트림이 종료될 경우 실행된다. player_list에서 해당 player를 pop하고 attendee에게 알린다.
+
 2. gamehandler
+
+ 게임 실행에 필요한 인스턴스들을 모두 포함한 클래스. 
 
 `run`
 
