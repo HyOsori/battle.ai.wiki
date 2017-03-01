@@ -45,41 +45,72 @@ player의 스트림이 종료될 경우 실행된다. player_list에서 해당 p
 
 `run`
 
+ 실질적으로 게임 시작과 종료를 다루는 메소드. _player_handler를 통해 player의 게임 플레이 정보를 받아온다. 게임이 종료될 경우 destroy_room()으로 해당게임을 위해 생성된 room을 파괴한다.
+
 `_play_handler`
+ 
+ player의 게임 플레이를 다룬다.
 
 `request_ready`
+ 
+ 시합 준비가 되었는지 체크하는 메소드.
+ 소켓 연결이 유효한지, observer와 커뮤니케이션이 되는지 체크. 
 
 `on_init_game`
 
 `find_player_by_pid`
 
 `request`
+ 
+ game파트가 이 function을 호출해서 player의 응답을 받아온다.
 
 `notify`
+ 
+ game 정보를 출력하기 위해 game파트에서 function을 call한다.
 
-`on_end`
+`on_end` 
+
+ 게임이 종료될때 game파트에 의해 호출되어 게임 결과 정보를 출력한다. 비정상, 정상 종료를 판별하기도 한다.
 
 `handle_game_end`
 
 `destroy_room`
+ 
+ 게임이 종료되면 room을 파괴한다. player들은 robby로 돌아간다.
 
 `delay_action`
+ 
+ 게임 플레이에 딜레이를 준다.
+
 
 3. observerhandler
 
 `initialize`
 
+ observer, player 리스트, 그리고 디비를 초기화한다.
+
 `open`
+ 
+ 새로운 observer를 받아 observer 리스트에 추가한다.
 
 `on_message`
+ 
+ Observer로부터 메세지를 받았을때 호출되는 메소드.
 
 `on_close`
+ 
+ observer list를 pop한다.
+
 
 `check_origin`
 
 `_response_user_list`
 
 `_response_match`
+
+ 해당 data의 player들을 모아서 room을 생성한다. 
+room과 player_list, observer_list, 게임 스피드 정보로 TurnGameHandler를 실행한다.
+
 
 
 
