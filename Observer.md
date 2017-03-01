@@ -1,9 +1,9 @@
 #Index
-1. [Role of Observer](https://github.com/HyOsori/battle.ai/wiki/Observer#role-of-observer-)
-2. [Structure](https://github.com/HyOsori/battle.ai/wiki/Observer#structure-)
+1. [Role of Observer](https://github.com/HyOsori/battle.ai/wiki/Observer#role-of-observer)
+2. [Structure](https://github.com/HyOsori/battle.ai/wiki/Observer#structure)
     * html file
     * javascript files
-3. [How to make new game](https://github.com/HyOsori/battle.ai/wiki/Observer#how-to-make-new-game-)
+3. [How to make new game](https://github.com/HyOsori/battle.ai/wiki/Observer#how-to-make-new-game)
 
 <!--link is not working now-->
 
