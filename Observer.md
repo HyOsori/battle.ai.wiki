@@ -1,20 +1,20 @@
 #Index
-1. [Role of Observer](#1장)
-2. [Structure](#2장)
+1. [Role of Observer](https://github.com/HyOsori/battle.ai/wiki/Observer#role-of-observer-)
+2. [Structure](https://github.com/HyOsori/battle.ai/wiki/Observer#structure-)
     * html file
     * javascript files
-3. [How to make new game](#3장)
+3. [How to make new game](https://github.com/HyOsori/battle.ai/wiki/Observer#how-to-make-new-game-)
 
 <!--link is not working now-->
 
 
-##Role of Observer <a id="1장"></a>
+##Role of Observer
 
 Observer는 [Server](https://github.com/HyOsori/battle.ai/wiki/Server)로부터 `Player`와 게임에 대한 정보를 받아 `Web Browser`에 표시함으로써 사용자가 게임의 진행상황을 관전할 수 있도록 하는 서비스를 제공한다.
 
 
 
-##Structure <a id="2장"></a>
+##Structure
 
 Observer를 담당하는 file 및 directory는 다음과 같다.
 ~~~
@@ -89,4 +89,4 @@ battle.ai
 
 
 
-##How to make new game <a id="3장"></a>
+##How to make new game
