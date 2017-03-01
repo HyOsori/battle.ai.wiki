@@ -30,7 +30,7 @@ The parsing_data function should return the appropriate return value according t
 
 >def init(self, game_server):
 게임에 사용될 변수를 초기화한다.
-
+    
 >def on_ready(self, player_list):
 서버에 접속한 사용자를 list에 추가하고,
 게임에 필요한 데이터를 on_init_game으로 보낸다.
@@ -38,6 +38,33 @@ The parsing_data function should return the appropriate return value according t
 >def on_start(self):
 게임 Phase를 등록하고,
 등록한 Phase의 on_start를 호출한다.
+
+>def on_action(self, pid, dict_data):
+등록한 Phase의 do_action를 호출한다.
+
+>def change_phase(self, index):
+현재 Phase의 on_end를 호출, 다음 Phase의 on_start를 호출한다.
+
+>def change_turn(self, index=None):
+turn을 바꿔준다
+
+>def now_turn(self):
+return: now_turn player
+
+>def request(self, pid, message_type, dict_data):
+해당 유저에게 message_type와 부가정보 dict_data에 맞는 반환을 요청한다.
+
+>def end(self, error_code,result_list=None):
+send server "logic_server end"
+
+>def get_shared_dict(self):
+return self._shared_dict
+
+>def get_player_list(self):
+return self._player_list
+
+>def notify(self, message_type, dict_data):
+Send Data to Observer
 
 ###* 2. Phase
 게임의 현 상태를 나타낸다
