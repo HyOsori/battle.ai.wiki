@@ -3,9 +3,7 @@
 2. [Structure](#2장)
     * html file
     * javascript files
-3. [How to use this code](#3장)
-    * How to add new functions
-    * How to modify existing functions
+3. [How to make new game](#3장)
 
 <!--link is not working now-->
 
@@ -38,13 +36,9 @@ battle.ai
 |   |
 |   \---examples
 |       |
-|       +---baskin
+|       +---game1
 |       |   \---게임에 따라 추가로 필요한 files...
-|       +---omok
-|       |   \---...
-|       +---othello
-|       |   \---...
-|       \---pixels
+|       \---game2
 |           \---...
 |
 \---templates
@@ -81,18 +75,18 @@ battle.ai
 
 ###javascript files
 
-`basicFunction.js` : 다른 JS file에서 공통적으로 사용될 수 있는 function을 정의한다.<br>
+`basicFunction.js` : 다른 JS file에서 공통적으로 사용될 수 있는 function 및 variable을 정의한다.<br>
 
-`lobby.js` : lobby page에서 사용되는 function을 정의한다.<br>
+`lobby.js` : match 등의 lobby page에서 사용되는 function 및 variable을 정의한다.<br>
 
-`gameBoard.js` : gameBoard page에서 사용되는 function을 정의한다.<br>
+`gameBoard.js` : 게임판을 그리는 등의 gameBoard page에서 사용되는 function 및 variable을 정의한다.<br>
 
-`gameResult.js` : gameResult page에서 사용되는 function을 정의한다.<br>
+`gameResult.js` : 게임 결과를 집계하는 등의 gameResult page에서 사용되는 function 및 variable을 정의한다.<br>
 
-`setting.js` : title, match_cnt, [protocol](https://github.com/HyOsori/battle.ai/wiki/Overall-Description-about-implementation#with-observer) 등의 게임 단위로 달라질 수 있는 값을 설정한다.<br>
+`setting.js` : title, match_cnt, [protocol](https://github.com/HyOsori/battle.ai/wiki/Overall-Description-about-implementation#with-observer) 등의 게임 단위로 달라질 수 있는 variable을 설정한다.<br>
 
 `main.js` : web socket 연결을 관리한다.<br>
 
 
 
-##How to use this code <a id="3장"></a>
+##How to make new game <a id="3장"></a>
