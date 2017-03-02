@@ -10,13 +10,13 @@
 
 ##Role of Observer
 
-Observer는 [Server](https://github.com/HyOsori/battle.ai/wiki/Server)로부터 `Player`와 게임에 대한 정보를 받아 `Web Browser`에 표시함으로써 사용자가 게임의 진행상황을 관전할 수 있도록 하는 서비스를 제공한다.
-
+The Observer receives information about `Player` and the game from the [Server](https://github.com/HyOsori/battle.ai/wiki/Server) and indicates to `Web Browser` so the user can observe the process of the game with provided service.
 
 
 ##Structure
 
-Observer를 담당하는 file 및 directory는 다음과 같다.
+The files and directories which take charge of Observer follows the box down this sentence.
+
 ~~~
 battle.ai
 |
@@ -47,9 +47,9 @@ battle.ai
 
 ###html file
 
-현재 html file은 `index.html` 단 하나만 존재한다.
+`index.html` is the only html file exist.
 
-`index.html` : css, javascript file을 연결하고 각 페이지에 사용되는 element를 묶어 배치한다.
+`index.html` : connects css and javascript files and binds the element and place which can be used on each page.
 
 ~~~html
 <html>
@@ -70,7 +70,7 @@ battle.ai
 </html>
 ~~~
 
-> overriding과 load되는 순서를 위해 위의 순서대로 JS file을 연결한다.
+> Locate JS files as the box above this sentence for overriding and load procedure.
 
 
 ###javascript files
