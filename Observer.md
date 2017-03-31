@@ -1,4 +1,4 @@
-#Index
+# Index
 1. [Role of Observer](https://github.com/HyOsori/battle.ai/wiki/Observer#role-of-observer)
 2. [Structure](https://github.com/HyOsori/battle.ai/wiki/Observer#structure)
     * html file
@@ -8,12 +8,12 @@
 <!--link is not working now-->
 
 
-##Role of Observer
+## Role of Observer
 
 The Observer receives information about `Player` and the game from the [Server](https://github.com/HyOsori/battle.ai/wiki/Server) and indicates to `Web Browser` so the user can observe the process of the game with provided service.
 
 
-##Structure
+## Structure
 
 The files and directories which take charge of Observer follows the box down this sentence.
 
@@ -45,7 +45,7 @@ battle.ai
         index.html
 ~~~
 
-###html file
+### html file
 
 `index.html` is the only html file exist.
 
@@ -73,7 +73,7 @@ battle.ai
 > Locate JS files as the box above this sentence for overriding and load procedure.
 
 
-###javascript files
+### javascript files
 
 `basicFunction.js` : 다른 JS file에서 공통적으로 사용될 수 있는 function 및 variable을 정의한다.<br>
 
@@ -89,4 +89,4 @@ battle.ai
 
 
 
-##How to make new game
+## How to make new game
