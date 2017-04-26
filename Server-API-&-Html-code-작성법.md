@@ -53,7 +53,7 @@ tornado 에서는 모든 웹 페이지의 틀이 되는 html 문서를 작성하
 </form>
 {% end %}
 
-{% block footer %}
+{% block bottom %}
 <p>LICENSE</p><br>
 <p>OPEN SOURCE</p><br>
 <p>GITHUB LINK</p><br>
@@ -66,4 +66,35 @@ tornado 에서는 모든 웹 페이지의 틀이 되는 html 문서를 작성하
 4) base.html 에서 `{% block ??? %} {% block end %}` 라고 표시한 부분에 원하는 code를 넣고 싶다면 위의 login.html 처럼 `{ block ??? %}` 와 {% block end %}` 사이에 code를 작성한다.
 5) code 를 작성한 후 tornado web server 를 실행해서 login.html 의 rendering 된 결과를 확인해보자
 6) block 부분이 내가 작성한 코드로 채워져서 잘 rendering 되었을 것이다.
+
+#### login.html을 rendering 한 결과
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <!--css code-->
+    {% block head %}{% end %}
+
+</head>
+<body>
+
+<div id="body"> 
+<form action="/auth/login" method="POST">
+  Email: <input name="email" type="text"><br>
+  Password: <input name="password" type="password"><br>
+  Password confirm <input name="password_confirm" type="password"><br>
+
+  <input type="submit">
+</form>
+</div>
+
+<!--script code-->
+<p>LICENSE</p><br>
+<p>OPEN SOURCE</p><br>
+<p>GITHUB LINK</p><br>
+</body>
+</html>
+```
 
