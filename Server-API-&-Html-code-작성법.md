@@ -1,13 +1,13 @@
 # How to develop web frontend
 
-* Html code 작성법
-* Server API
+* [html code 작성법](#chapter1)
+* [Server API](#chapter2)
 
 sample directory에 있는 파일들을 참고하면서 보면 도움 될 것이다.
 
 python이 web page를 어떻게 rendering 해주는가?
 
-## Html code 작성법
+## <a name="chapter1">html code 작성법</a>
 
 ### base.html
 
@@ -165,4 +165,6 @@ current_user = User()
 더 많이 내용은 [Tornado Docs](http://www.tornadoweb.org/en/stable/template.html) 를 참고 하면 알 수 있다.
 
 
-## Server API
+## <a name="chapter2">Server API</a>
+
+
