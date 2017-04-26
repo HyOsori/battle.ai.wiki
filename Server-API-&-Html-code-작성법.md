@@ -166,5 +166,9 @@ current_user = User()
 
 
 ## <a name="chapter2">Server API</a>
+* SignIn
+* SignUp
+* 
+* Websocket을 이용한 통신
 
 
