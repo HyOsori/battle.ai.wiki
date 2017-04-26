@@ -1,4 +1,4 @@
-# How to develop web
+# How to develop web frontend
 
 sample directory에 있는 파일들을 참고하면서 보면 도움 될 것이다.
 
