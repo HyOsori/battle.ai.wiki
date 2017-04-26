@@ -169,6 +169,6 @@ current_user = User()
 * SignIn
 * SignUp
 * 
-* Websocket을 이용한 통신
+* [Websocket을 이용한 통신](https://github.com/HyOsori/battle.ai/wiki/Websocket-Protocol)
 
 
