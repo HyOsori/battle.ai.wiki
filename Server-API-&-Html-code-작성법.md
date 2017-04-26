@@ -159,7 +159,7 @@ current_user = User()
 
 위에서 본 `{% if current_user %}` 처럼 `{% %}`를 사용하면 python 문법을 사용할 수 있다.
 
-더 많이 내용은 [tornado docs](http://www.tornadoweb.org/en/stable/template.html) 를 참고 하면 알 수 있다.
+더 많이 내용은 [Tornado Docs](http://www.tornadoweb.org/en/stable/template.html) 를 참고 하면 알 수 있다.
 
 
 
