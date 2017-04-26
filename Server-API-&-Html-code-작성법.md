@@ -98,3 +98,68 @@ tornado 에서는 모든 웹 페이지의 틀이 되는 html 문서를 작성하
 </html>
 ```
 
+### web page code 작성시 알아야 될 점
+
+tornado는 webpage를 작성된 그대로 뿌려주는게 아니고 server 에서 한번 처리해서 뿌려주는 방식이기 때문에 server 에서 제공하는 변수 및 function 을 활용할 수 있다.
+
+현재는 내가 별로 아는게 없어서 제공 되는게 몇개 없다. ㅠㅠ
+
+#### 사용 방법
+
+`{{ }}` 안에 python에서 변수 호출 하듯 쓰면된다.
+
+```python
+handler.settings = { "title": "Battle.AI" }
+
+class User(object):
+    def __init__(self):
+        self.name = None
+        self.password = None
+
+current_user = User()
+```
+
+실제 code 에서는 어떻게 부르는지 보자
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{ handler.settings["title"] }}</title>
+    <link rel="alternate" href="/feed" type="application/atom+xml" title="{{ handler.settings['title'] }}">
+    <!--css code-->
+    {% block head %}{% end %}
+</head>
+<body>
+<div id="header">
+    <a>{{ handler.settings["title"] }}</a>
+
+    {% if current_user %}
+    <p>{{ current_user.name }}</p>
+    {% else %}
+    <form action="/auth/sign_in" method="POST">
+        <input name="email" type="text">
+        <input name="password" type="password">
+        <input type="submit">
+    </form>
+    {% end %}
+</div>
+
+<div id="body">{% block body %}{% end %}</div>
+<div id="footer">{%block footer %}{% end %}</div>
+
+<!--script code-->
+{% block bottom %}{% end %}
+</body>
+</html>
+```
+
+다음과 같이 code 를 작성하면 `{{ handle.settings["title" }}` 자리에는 "Battle.ai" 라는 string이 들어가 있고 {{ current_user.name }} 하면 해당 user의 name variable 이 들어가 있다. 
+
+위에서 본 `{% if current_user %}` 처럼 `{% %}`를 사용하면 python 문법을 사용할 수 있다.
+
+더 많이 내용은 [tornado docs](http://www.tornadoweb.org/en/stable/template.html) 를 참고 하면 알 수 있다.
+
+
+
