@@ -82,7 +82,26 @@ on_end(self, error_code, (game_dependent_result)):
 
 ```javascript
 > *ai logic error*: { (customized by game_builder, it started from 100 ~ 199 ) }
- - 101: init error
+ # set local game variable
+ - 101: "init_variable"
+ - 102: "set_init_dict_using_init_variable"
+ - 103: "set_shared_dict_to_send_other_phase"
+ - 104: "get_shared_dict"
+ - 105: "change_phase"
+ - 106: "change_turn"
+ - 107: "validate_player"
+
+ # parsing server dependent data
+ - 130: "get_player_list"
+ - 131: "get_game_dict_data"
+
+ # request_server
+ - 160: "on_init_game"
+ - 161: "notify_to_observer"
+ - 162: "request_to_server"
+
+ # user_define_error
+ - 180: "user_game_error"
 ```
 
 ```javascript
