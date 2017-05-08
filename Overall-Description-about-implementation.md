@@ -76,15 +76,26 @@ on_end(self, error_code, (game_dependent_result)):
 ```
 > **IMPORTANT**: error code classification
 
+```javascript
 > *normal_end*: 0
+```
 
+```javascript
 > *ai logic error*: { (customized by game_builder, it started from 100 ~ 199 ) }
+ - 101: init error
+```
 
+```javascript
 > *socket error*: { 200: "connection_lost", 201: "time_out" }
+```
 
+```javascript
 > *wrong message*: { 300: "not_json_data", 301: "message_type_error" }
+```
 
+```javascript
 > *unexpected error*: 400
+```
 
 * `request`
 
