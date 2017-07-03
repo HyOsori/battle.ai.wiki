@@ -171,14 +171,66 @@ current_user = User()
 * 
 * [Websocket을 이용한 통신](https://github.com/HyOsori/battle.ai/wiki/Websocket-Protocol)
 
+## Login Page
+
 ### SignUp
-**POST**
 
-/auth/signup
+***POST***
 
-{
-  "name": (user name)
-  "password": (user password)
-}
+`/auth/signup`
+
+`{ "name": (user_name), "password": (user_password) }`
+
+    * username: (string)
+    * user_password: (string)
+
+### SignIn
+
+***POST***
+
+`/auth/signin`
+
+`{ "name": (user_name), "password": (user_password) }`
+
+    * username: (string)
+    * user_password: (string)
+
+## Lobby Page
+
+***Web socket***
+
+`/lobby/websocket`
+
+* game log data init
+
+    * send to server: `{"msg": "gamelog", "msg_type": "init"}`
+    * receive from server: `{"msg": "gamelog", "msg_type": "init", "data": []}`
+
+* when game log is added
+
+    * receive from server: `{"msg": "gamelog", "msg_type": "add", "data": (gamelog)}`
+
+* send your chat
+
+    * send to server: `{"msg": "chat", "msg_type": "send", "data": (chat)}`
+
+* receive other's chat
+
+    * receive from server: `{"msg": "chat", "msg_type": "receive", "data": (chat)}`
+
+## Game Page
+
+* request match
+
+    * send to server: `{"msg": "gamehandler", "msg_type": `
+
+* receive response for matching
+
+    * receive from server: `{}`
+
+* receive game status
+
+    * receive from server: `{}`
+
 
 
