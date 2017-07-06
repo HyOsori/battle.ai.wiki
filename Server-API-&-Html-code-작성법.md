@@ -201,6 +201,12 @@ current_user = User()
 
 `/lobby/websocket`
 
+### game log
+```javascript
+// game log
+{"_id": (string), "game_result": (not yet ...), "game_message_list": [(game_message - game page 에서 주고  받는 message)]}
+```
+
 * game log data init
 
     * send to server: `{"msg": "gamelog", "msg_type": "init"}`
@@ -209,6 +215,13 @@ current_user = User()
 * when game log is added
 
     * receive from server: `{"msg": "gamelog", "msg_type": "add", "data": (gamelog)}`
+
+### Chat
+```javascript
+// chat
+{"name": (string), "date": (long), "message": (string)}
+```
+
 
 * send your chat
 
