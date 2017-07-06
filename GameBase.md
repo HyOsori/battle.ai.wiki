@@ -10,12 +10,12 @@
      + AIParser.py
      + Client.py
 
-####Directory
+#### Directory
 * gamebase: AI대전을 위해 directory 제공  
 * game: game을 진행하는데 관련된 class 제공
 * client: 서버와 관련된 class 제공 
 
-####Class
+#### Class
 1. __TurnGameLogic__: It has the basic API that a person who develops an AI game should use.  
 2. __Phase__:  states of the game. communicating with the server and show appropriate responses. It should be managed by TurnGameLogic.  
 3. __AIParser__:  Implementation of artificial intelligence. You need to be prepared for each message to know what the client does when receiving a message.
@@ -25,7 +25,7 @@ The parsing_data function should return the appropriate return value according t
 
 **2. class function**
 ---
-####* 1. TurnGameLogic
+#### * 1. TurnGameLogic
 사용자는 TurnGameLogic을 상속받아 게임을 관리한다.
 
 >def init(self, game_server):
@@ -66,7 +66,7 @@ return self._player_list
 >def notify(self, message_type, dict_data):
 Send Data to Observer
 
-###* 2. Phase
+### * 2. Phase
 게임의 현 상태를 나타낸다
 
 >init
@@ -104,8 +104,8 @@ TurnGameLogic에서 초기화한 변수를 Phase로 가져와서 초기화하기
 >notify
 서버에게 observer에게 데이터를 전달하라고 요청한다.
 
-###* 3. 
+### * 3. 
 this
 
-###* 4. 
+### * 4. 
 this
