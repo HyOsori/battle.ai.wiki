@@ -204,7 +204,7 @@ current_user = User()
 ### game log
 ```javascript
 // game log
-{"_id": (string), "game_result": (not yet ...), "game_message_list": [(game_message - game page 에서 주고  받는 message)]}
+{"_id": (string), "game_result": (not yet ...), "players": [(string)]}
 ```
 
 * game log data init
