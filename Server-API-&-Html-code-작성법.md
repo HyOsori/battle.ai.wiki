@@ -253,7 +253,12 @@ current_user = User()
 
 * request match
 
-    * send to server: `{"msg": "gamehandler", "msg_type": `
+    * send to server: `{"msg": "gamehandler", "msg_type": "match", "data": (match_object)}`
+    ```
+    // match object
+    {"type": "user", "players": [(string)]}
+    {"type": "gamelog", "_id": (string)}
+    ```
 
 * receive response for matching
 
