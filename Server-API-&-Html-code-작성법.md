@@ -197,6 +197,14 @@ current_user = User()
 
 ## Lobby Page
 
+***POST***
+
+`/lobby/game/request`
+
+    * request user match: `{"type": "user", "players": [(string), (string)]
+    * request play gamelog: `{"type": "gamelog", "_id": (string)}`
+
+
 ***Web socket***
 
 `/lobby/websocket`
