@@ -231,6 +231,16 @@ current_user = User()
 
     * receive from server: `{"msg": "chat", "msg_type": "receive", "data": (chat)}`
 
+### User
+
+* user data init
+    * send to server: `{"msg": "user", "msg_type": "init"}`
+    * receive from server: `{"msg": "user", "msg_type": "init", "data": [(string)]}`
+
+* user data added
+    * receive from server: `{"msg": "user", "msg_type": "add", "data": (string)}`
+
+
 ## Game Page
 
 * request match
